@@ -1,5 +1,5 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-11-27T16:29:45.361Z */
+/* Обновлено: 2026-11-28T15:22:28.934Z */
 window.INTELLECT_GENERATED = [
   {
     "id": "hugging-face-taking-trainium3-to-the-track-generat",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-11-27T16:29:45.361Z";
+window.INTELLECT_GENERATED_AT = "2026-11-28T15:22:28.934Z";
