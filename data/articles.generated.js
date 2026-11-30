@@ -1,16 +1,58 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-11-29T15:24:52.583Z */
+/* Обновлено: 2026-11-30T18:56:55.587Z */
 window.INTELLECT_GENERATED = [
   {
-    "id": "hugging-face-taking-trainium3-to-the-track-generat",
+    "id": "openai-netomi-unlocks-the-agentic-web-for-the-ente",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "author": "Лента OpenAI",
+    "date": "2026-11-30",
+    "readMins": 3,
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
+    "body": [
+      {
+        "t": "p",
+        "c": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-smart-biz-it-builds-a-cyber-coach-for-small",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "excerpt": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "author": "Лента OpenAI",
+    "date": "2026-11-30",
+    "readMins": 3,
+    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "body": [
+      {
+        "t": "p",
+        "c": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-introducing-olmicro-small-efficient-h",
     "category": "ai",
     "source": "Hugging Face",
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
     "excerpt": "Подробности — в полном материале на сайте источника.",
     "author": "Лента Hugging Face",
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "readMins": 3,
-    "link": "https://huggingface.co/blog/video-trainium3",
+    "link": "https://huggingface.co/blog/allenai/olmicro",
     "body": [
       {
         "t": "p",
@@ -23,15 +65,15 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-introducing-the-llama-cpp-benchmark-d",
+    "id": "hugging-face-granite-docling-v2-compact-vision-lan",
     "category": "ai",
     "source": "Hugging Face",
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
     "excerpt": "Подробности — в полном материале на сайте источника.",
     "author": "Лента Hugging Face",
-    "date": "2026-11-26",
+    "date": "2026-11-30",
     "readMins": 3,
-    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
     "body": [
       {
         "t": "p",
@@ -44,15 +86,15 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-building-on-nemotron-3-5-parse-open-d",
+    "id": "hugging-face-autofa-towards-targeted-ai-improvemen",
     "category": "ai",
     "source": "Hugging Face",
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+    "title": "AutoFA: Towards Targeted AI Improvement",
     "excerpt": "Подробности — в полном материале на сайте источника.",
     "author": "Лента Hugging Face",
-    "date": "2026-11-26",
+    "date": "2026-11-30",
     "readMins": 3,
-    "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+    "link": "https://huggingface.co/blog/nvidia/autofa",
     "body": [
       {
         "t": "p",
@@ -65,15 +107,15 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-swarms-flocks-gangs-how-to-build-trai",
+    "id": "hugging-face-edge-ai-in-wonderland",
     "category": "ai",
     "source": "Hugging Face",
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "title": "Edge AI in wonderland",
     "excerpt": "Подробности — в полном материале на сайте источника.",
     "author": "Лента Hugging Face",
-    "date": "2026-11-26",
+    "date": "2026-11-30",
     "readMins": 3,
-    "link": "https://huggingface.co/blog/training-swarms",
+    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
     "body": [
       {
         "t": "p",
@@ -120,48 +162,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-how-intentful-uses-dots-to-make-more-time-f",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "How Intentful uses dots to make more time for growth",
-    "excerpt": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "author": "Лента OpenAI",
-    "date": "2026-11-24",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/intentful-dots",
-    "body": [
-      {
-        "t": "p",
-        "c": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-how-ifood-scales-coding-agents-across-15-00",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента OpenAI",
-    "date": "2026-11-24",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/ifood",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-11-29T15:24:52.583Z";
+window.INTELLECT_GENERATED_AT = "2026-11-30T18:56:55.587Z";
