@@ -1,6 +1,111 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-11-30T18:56:55.587Z */
+/* Обновлено: 2026-12-02T01:59:06.169Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "openai-openai-and-aws-expand-partnership-at-re-inv",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-01",
+    "readMins": 3,
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "google-deepmind-cellgemma-predicting-cell-response",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-01",
+    "readMins": 3,
+    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "google-deepmind-accurate-scientific-data-curation-",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-01",
+    "readMins": 3,
+    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "body": [
+      {
+        "t": "p",
+        "c": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-introducing-dr-tulu-2-an-open-deep-re",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-01",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-harness-engineering-through-configura",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-01",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "openai-netomi-unlocks-the-agentic-web-for-the-ente",
     "category": "ai",
@@ -15,6 +120,27 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-people-must-remain-in-control-of-the-future",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "People must remain in control of the future",
+    "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "author": "Лента OpenAI",
+    "date": "2026-11-30",
+    "readMins": 3,
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
       },
       {
         "t": "p",
@@ -44,15 +170,15 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-introducing-olmicro-small-efficient-h",
+    "id": "hugging-face-state-of-open-source-on-hugging-face-",
     "category": "ai",
     "source": "Hugging Face",
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
     "excerpt": "Подробности — в полном материале на сайте источника.",
     "author": "Лента Hugging Face",
     "date": "2026-11-30",
     "readMins": 3,
-    "link": "https://huggingface.co/blog/allenai/olmicro",
+    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
     "body": [
       {
         "t": "p",
@@ -78,90 +204,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-autofa-towards-targeted-ai-improvemen",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-11-30",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/nvidia/autofa",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-edge-ai-in-wonderland",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Edge AI in wonderland",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-11-30",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-gpt-6-models-demonstrate-intrinsic-protein-",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "excerpt": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "author": "Лента OpenAI",
-    "date": "2026-11-24",
-    "readMins": 3,
-    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "body": [
-      {
-        "t": "p",
-        "c": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-searching-for-distant-planets-with-astra",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Searching for distant planets with Astra",
-    "excerpt": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-    "author": "Лента OpenAI",
-    "date": "2026-11-24",
-    "readMins": 3,
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "body": [
-      {
-        "t": "p",
-        "c": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
       },
       {
         "t": "p",
@@ -204,48 +246,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "google-deepmind-introducing-gemini-4-neon",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "Introducing Gemini 4 Neon",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-11-18",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "google-deepmind-genie-4-is-now-available",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "Genie 4 is now available",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-11-18",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-11-30T18:56:55.587Z";
+window.INTELLECT_GENERATED_AT = "2026-12-02T01:59:06.169Z";
