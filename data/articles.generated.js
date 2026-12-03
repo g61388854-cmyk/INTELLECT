@@ -1,20 +1,167 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-02T01:59:06.169Z */
+/* Обновлено: 2026-12-03T06:54:55.740Z */
 window.INTELLECT_GENERATED = [
   {
-    "id": "openai-openai-and-aws-expand-partnership-at-re-inv",
+    "id": "hugging-face-visionpsy2-pushing-the-sub-1b-frontie",
     "category": "ai",
-    "source": "OpenAI",
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-01",
+    "source": "Hugging Face",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-03",
     "readMins": 3,
-    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
     "body": [
       {
         "t": "p",
-        "c": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-the-demand-for-frontier-intelligence",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "The demand for frontier intelligence",
+    "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-02",
+    "readMins": 3,
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-how-leave-a-nest-s-cio-caught-an-outdated-s",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-02",
+    "readMins": 3,
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
+    "body": [
+      {
+        "t": "p",
+        "c": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-openai-and-salesforce-expand-partnership-to",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-02",
+    "readMins": 3,
+    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-joint-statement-on-transition-to-post-quant",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-02",
+    "readMins": 3,
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "body": [
+      {
+        "t": "p",
+        "c": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-introducing-molmoweb-2-advancing-open",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-02",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-eva-bench-goes-multilingual-what-engl",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-02",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-voice-code-bench-joins-the-open-asr-l",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-02",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/voice-code-bench",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -57,153 +204,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-introducing-dr-tulu-2-an-open-deep-re",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-01",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-harness-engineering-through-configura",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-01",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-netomi-unlocks-the-agentic-web-for-the-ente",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "author": "Лента OpenAI",
-    "date": "2026-11-30",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/netomi-2026",
-    "body": [
-      {
-        "t": "p",
-        "c": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-people-must-remain-in-control-of-the-future",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "People must remain in control of the future",
-    "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-    "author": "Лента OpenAI",
-    "date": "2026-11-30",
-    "readMins": 3,
-    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "body": [
-      {
-        "t": "p",
-        "c": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-smart-biz-it-builds-a-cyber-coach-for-small",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "excerpt": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-    "author": "Лента OpenAI",
-    "date": "2026-11-30",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "body": [
-      {
-        "t": "p",
-        "c": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-state-of-open-source-on-hugging-face-",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-11-30",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-granite-docling-v2-compact-vision-lan",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-11-30",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-02T01:59:06.169Z";
+window.INTELLECT_GENERATED_AT = "2026-12-03T06:54:55.740Z";
