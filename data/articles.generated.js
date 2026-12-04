@@ -1,6 +1,111 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-03T06:54:55.740Z */
+/* Обновлено: 2026-12-04T14:38:52.151Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "hugging-face-welcome-qwen-4-cutting-edge-intellige",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-04",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/qwen4",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-how-we-measure-alignment",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "How we measure alignment",
+    "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-03",
+    "readMins": 3,
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "body": [
+      {
+        "t": "p",
+        "c": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-intuit-and-openai-build-nightfalcon-to-secu",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-03",
+    "readMins": 3,
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "body": [
+      {
+        "t": "p",
+        "c": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-pillsbury-is-rethinking-access-to-its-colle",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-03",
+    "readMins": 3,
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "body": [
+      {
+        "t": "p",
+        "c": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-molmo-3-bringing-3d-understanding-and",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-03",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "hugging-face-visionpsy2-pushing-the-sub-1b-frontie",
     "category": "ai",
@@ -44,90 +149,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-how-leave-a-nest-s-cio-caught-an-outdated-s",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-02",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/leave-a-nest",
-    "body": [
-      {
-        "t": "p",
-        "c": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-openai-and-salesforce-expand-partnership-to",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-02",
-    "readMins": 3,
-    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "body": [
-      {
-        "t": "p",
-        "c": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-joint-statement-on-transition-to-post-quant",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Joint statement on transition to post-quantum cryptography",
-    "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-02",
-    "readMins": 3,
-    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "body": [
-      {
-        "t": "p",
-        "c": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-introducing-molmoweb-2-advancing-open",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-02",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/allenai/molmoweb2",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "hugging-face-eva-bench-goes-multilingual-what-engl",
     "category": "ai",
     "source": "Hugging Face",
@@ -137,27 +158,6 @@ window.INTELLECT_GENERATED = [
     "date": "2026-12-02",
     "readMins": 3,
     "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-voice-code-bench-joins-the-open-asr-l",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Voice Code Bench joins the Open ASR Leaderboard",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-02",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/voice-code-bench",
     "body": [
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-03T06:54:55.740Z";
+window.INTELLECT_GENERATED_AT = "2026-12-04T14:38:52.151Z";
