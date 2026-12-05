@@ -1,6 +1,69 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-04T14:38:52.151Z */
+/* Обновлено: 2026-12-05T15:28:14.991Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "openai-expanding-ai-access-for-california-s-public",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Expanding AI access for California’s public servants",
+    "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-04",
+    "readMins": 3,
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "body": [
+      {
+        "t": "p",
+        "c": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-sierra-completes-3-months-of-work-in-2-days",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-04",
+    "readMins": 3,
+    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "body": [
+      {
+        "t": "p",
+        "c": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-ash-a-leading-physical-ai-model-built",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-04",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "hugging-face-welcome-qwen-4-cutting-edge-intellige",
     "category": "ai",
@@ -65,27 +128,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-pillsbury-is-rethinking-access-to-its-colle",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Pillsbury is rethinking access to its collective legal knowledge",
-    "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-03",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/pillsbury",
-    "body": [
-      {
-        "t": "p",
-        "c": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "hugging-face-molmo-3-bringing-3d-understanding-and",
     "category": "ai",
     "source": "Hugging Face",
@@ -116,48 +158,6 @@ window.INTELLECT_GENERATED = [
     "date": "2026-12-03",
     "readMins": 3,
     "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-the-demand-for-frontier-intelligence",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "The demand for frontier intelligence",
-    "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-02",
-    "readMins": 3,
-    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "body": [
-      {
-        "t": "p",
-        "c": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-eva-bench-goes-multilingual-what-engl",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-02",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
     "body": [
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-04T14:38:52.151Z";
+window.INTELLECT_GENERATED_AT = "2026-12-05T15:28:14.991Z";
