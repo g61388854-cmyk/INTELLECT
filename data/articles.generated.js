@@ -1,6 +1,27 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-05T15:28:14.991Z */
+/* Обновлено: 2026-12-06T15:30:33.187Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "openai-joint-statement-from-openai-and-anthropic-o",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-05",
+    "readMins": 3,
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "openai-expanding-ai-access-for-california-s-public",
     "category": "ai",
@@ -99,27 +120,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-intuit-and-openai-build-nightfalcon-to-secu",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-03",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/intuit",
-    "body": [
-      {
-        "t": "p",
-        "c": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
       },
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-05T15:28:14.991Z";
+window.INTELLECT_GENERATED_AT = "2026-12-06T15:30:33.188Z";
