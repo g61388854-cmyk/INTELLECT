@@ -1,6 +1,27 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-06T15:30:33.187Z */
+/* Обновлено: 2026-12-07T19:00:04.690Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "hugging-face-harness-adapters-for-all-now",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Harness Adapters for All, Now!",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-07",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/harness-adapters-for-all",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "openai-joint-statement-from-openai-and-anthropic-o",
     "category": "ai",
@@ -137,27 +158,6 @@ window.INTELLECT_GENERATED = [
     "date": "2026-12-03",
     "readMins": 3,
     "link": "https://huggingface.co/blog/allenai/molmo3",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-visionpsy2-pushing-the-sub-1b-frontie",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-03",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
     "body": [
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-06T15:30:33.188Z";
+window.INTELLECT_GENERATED_AT = "2026-12-07T19:00:04.690Z";
