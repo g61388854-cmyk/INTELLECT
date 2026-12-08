@@ -1,6 +1,69 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-07T19:00:04.690Z */
+/* Обновлено: 2026-12-08T18:02:59.217Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "openai-millennium-expands-access-to-openai-models-",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-08",
+    "readMins": 3,
+    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "body": [
+      {
+        "t": "p",
+        "c": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "google-deepmind-nano-banana-3-brings-precise-creat",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-08",
+    "readMins": 3,
+    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-post-quantum-ssh-on-the-hub",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Post-quantum SSH on the Hub",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-08",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/ssh-post-quantum",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "hugging-face-harness-adapters-for-all-now",
     "category": "ai",
@@ -128,48 +191,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-how-we-measure-alignment",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "How we measure alignment",
-    "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-03",
-    "readMins": 3,
-    "link": "https://openai.com/index/how-we-measure-alignment",
-    "body": [
-      {
-        "t": "p",
-        "c": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-molmo-3-bringing-3d-understanding-and",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-03",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/allenai/molmo3",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "google-deepmind-cellgemma-predicting-cell-response",
     "category": "research",
     "source": "Google DeepMind",
@@ -225,27 +246,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "google-deepmind-finding-faster-quantum-algorithms-",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-11-23",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "body": [
-      {
-        "t": "p",
-        "c": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
       },
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-07T19:00:04.690Z";
+window.INTELLECT_GENERATED_AT = "2026-12-08T18:02:59.217Z";
