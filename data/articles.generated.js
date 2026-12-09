@@ -1,20 +1,146 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-08T18:02:59.217Z */
+/* Обновлено: 2026-12-09T20:32:49.394Z */
 window.INTELLECT_GENERATED = [
   {
-    "id": "openai-millennium-expands-access-to-openai-models-",
+    "id": "openai-openai-and-moonshot-partner-to-introduce-ea",
     "category": "ai",
     "source": "OpenAI",
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
     "author": "Лента OpenAI",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "readMins": 3,
-    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
     "body": [
       {
         "t": "p",
-        "c": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+        "c": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-how-mazda-and-openai-are-rethinking-automot",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-09",
+    "readMins": 3,
+    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "body": [
+      {
+        "t": "p",
+        "c": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-what-you-can-build-in-24-hours-with-s",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-09",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-agents-that-wake-up-how-cuga-listens-",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-09",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-can-your-agent-s-memory-find-the-answ",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-09",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/recall-eval",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-scaling-a-coordinated-response-to-critical-",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-08",
+    "readMins": 3,
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "body": [
+      {
+        "t": "p",
+        "c": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-perplexity-builds-and-secures-ai-search-wit",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-08",
+    "readMins": 3,
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "body": [
+      {
+        "t": "p",
+        "c": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
       },
       {
         "t": "p",
@@ -44,141 +170,15 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-post-quantum-ssh-on-the-hub",
+    "id": "hugging-face-specter3-embeddings-for-scientific-se",
     "category": "ai",
     "source": "Hugging Face",
-    "title": "Post-quantum SSH on the Hub",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
     "excerpt": "Подробности — в полном материале на сайте источника.",
     "author": "Лента Hugging Face",
     "date": "2026-12-08",
     "readMins": 3,
-    "link": "https://huggingface.co/blog/ssh-post-quantum",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-harness-adapters-for-all-now",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Harness Adapters for All, Now!",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-07",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/harness-adapters-for-all",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-joint-statement-from-openai-and-anthropic-o",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-05",
-    "readMins": 3,
-    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "body": [
-      {
-        "t": "p",
-        "c": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-expanding-ai-access-for-california-s-public",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Expanding AI access for California’s public servants",
-    "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-04",
-    "readMins": 3,
-    "link": "https://openai.com/index/expanding-ai-access-california-government",
-    "body": [
-      {
-        "t": "p",
-        "c": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-sierra-completes-3-months-of-work-in-2-days",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-04",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "body": [
-      {
-        "t": "p",
-        "c": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-ash-a-leading-physical-ai-model-built",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-04",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-welcome-qwen-4-cutting-edge-intellige",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-04",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/qwen4",
+    "link": "https://huggingface.co/blog/allenai/specter3",
     "body": [
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-08T18:02:59.217Z";
+window.INTELLECT_GENERATED_AT = "2026-12-09T20:32:49.394Z";
