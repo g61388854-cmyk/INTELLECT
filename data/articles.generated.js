@@ -1,20 +1,20 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-09T20:32:49.394Z */
+/* Обновлено: 2026-12-10T22:21:18.555Z */
 window.INTELLECT_GENERATED = [
   {
-    "id": "openai-openai-and-moonshot-partner-to-introduce-ea",
+    "id": "openai-investing-in-san-francisco",
     "category": "ai",
     "source": "OpenAI",
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "title": "Investing in San Francisco",
+    "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
     "author": "Лента OpenAI",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "readMins": 3,
-    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "link": "https://openai.com/index/investing-in-san-francisco-housing",
     "body": [
       {
         "t": "p",
-        "c": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+        "c": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
       },
       {
         "t": "p",
@@ -23,19 +23,19 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-how-mazda-and-openai-are-rethinking-automot",
+    "id": "openai-honoring-human-rights-defenders",
     "category": "ai",
     "source": "OpenAI",
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "title": "Honoring human rights defenders",
+    "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
     "author": "Лента OpenAI",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "readMins": 3,
-    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "link": "https://openai.com/index/honoring-human-rights-defenders",
     "body": [
       {
         "t": "p",
-        "c": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+        "c": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
       },
       {
         "t": "p",
@@ -44,15 +44,57 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-what-you-can-build-in-24-hours-with-s",
+    "id": "openai-additional-privacy-information-for-australi",
     "category": "ai",
-    "source": "Hugging Face",
-    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "source": "OpenAI",
+    "title": "Additional privacy information for Australian users",
+    "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-10",
+    "readMins": 3,
+    "link": "https://openai.com/policies/au-privacy-information",
+    "body": [
+      {
+        "t": "p",
+        "c": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-reconstructing-molecular-structures-with-ai",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Reconstructing molecular structures with AI",
+    "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-10",
+    "readMins": 3,
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "google-deepmind-accurate-robust-transcription-for-",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "Accurate, robust transcription for real-world audio",
     "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-09",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-10",
     "readMins": 3,
-    "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
     "body": [
       {
         "t": "p",
@@ -65,15 +107,36 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-agents-that-wake-up-how-cuga-listens-",
+    "id": "google-deepmind-alphafold-kinome-mapping-the-inter",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-10",
+    "readMins": 3,
+    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "body": [
+      {
+        "t": "p",
+        "c": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-the-open-data-behind-nemotron-models",
     "category": "ai",
     "source": "Hugging Face",
-    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "title": "The Open Data Behind Nemotron Models",
     "excerpt": "Подробности — в полном материале на сайте источника.",
     "author": "Лента Hugging Face",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "readMins": 3,
-    "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
     "body": [
       {
         "t": "p",
@@ -86,15 +149,15 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-can-your-agent-s-memory-find-the-answ",
+    "id": "hugging-face-training-the-next-olmo-with-google-cl",
     "category": "ai",
     "source": "Hugging Face",
-    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "title": "Training the next Olmo with Google Cloud TPUs",
     "excerpt": "Подробности — в полном материале на сайте источника.",
     "author": "Лента Hugging Face",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "readMins": 3,
-    "link": "https://huggingface.co/blog/recall-eval",
+    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
     "body": [
       {
         "t": "p",
@@ -107,19 +170,19 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-scaling-a-coordinated-response-to-critical-",
+    "id": "hugging-face-qvac-transcribepsy2-more-accurate-mul",
     "category": "ai",
-    "source": "OpenAI",
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-08",
+    "source": "Hugging Face",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-10",
     "readMins": 3,
-    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
     "body": [
       {
         "t": "p",
-        "c": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -128,19 +191,19 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-perplexity-builds-and-secures-ai-search-wit",
+    "id": "hugging-face-phonon-tts-now-speaks-15-languages",
     "category": "ai",
-    "source": "OpenAI",
-    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-08",
+    "source": "Hugging Face",
+    "title": "Phonon TTS now speaks 15 languages",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-10",
     "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "link": "https://huggingface.co/blog/phonon-15-languages",
     "body": [
       {
         "t": "p",
-        "c": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -170,27 +233,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-specter3-embeddings-for-scientific-se",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-08",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/allenai/specter3",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "google-deepmind-cellgemma-predicting-cell-response",
     "category": "research",
     "source": "Google DeepMind",
@@ -204,48 +246,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "google-deepmind-accurate-scientific-data-curation-",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-12-01",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "body": [
-      {
-        "t": "p",
-        "c": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "google-deepmind-from-spectrum-to-structure-identif",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-    "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-11-24",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-    "body": [
-      {
-        "t": "p",
-        "c": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
       },
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-09T20:32:49.394Z";
+window.INTELLECT_GENERATED_AT = "2026-12-10T22:21:18.555Z";
