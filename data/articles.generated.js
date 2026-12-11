@@ -1,6 +1,111 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-10T22:21:18.555Z */
+/* Обновлено: 2026-12-11T23:12:47.943Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "openai-introducing-gpt-6-3-astra",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Introducing GPT‑6.3 Astra",
+    "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-11",
+    "readMins": 3,
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "body": [
+      {
+        "t": "p",
+        "c": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-how-mozilla-used-gpt-6-cyber-to-find-146-fi",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-11",
+    "readMins": 3,
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "body": [
+      {
+        "t": "p",
+        "c": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "google-deepmind-easing-power-grid-congestion",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "Easing power grid congestion",
+    "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-11",
+    "readMins": 3,
+    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "body": [
+      {
+        "t": "p",
+        "c": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-swarms-solos-messageboards-and-artifa",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-11",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/training-swarms-part-2",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-petabyte-scale-streaming-copy-from-am",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-11",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/hf-s3ream",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "openai-investing-in-san-francisco",
     "category": "ai",
@@ -36,48 +141,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-additional-privacy-information-for-australi",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Additional privacy information for Australian users",
-    "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-10",
-    "readMins": 3,
-    "link": "https://openai.com/policies/au-privacy-information",
-    "body": [
-      {
-        "t": "p",
-        "c": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-reconstructing-molecular-structures-with-ai",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Reconstructing molecular structures with AI",
-    "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-10",
-    "readMins": 3,
-    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "body": [
-      {
-        "t": "p",
-        "c": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
       },
       {
         "t": "p",
@@ -170,48 +233,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-qvac-transcribepsy2-more-accurate-mul",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-10",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-phonon-tts-now-speaks-15-languages",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Phonon TTS now speaks 15 languages",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-10",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/phonon-15-languages",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "google-deepmind-nano-banana-3-brings-precise-creat",
     "category": "research",
     "source": "Google DeepMind",
@@ -221,27 +242,6 @@ window.INTELLECT_GENERATED = [
     "date": "2026-12-08",
     "readMins": 3,
     "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "google-deepmind-cellgemma-predicting-cell-response",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-12-01",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
     "body": [
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-10T22:21:18.555Z";
+window.INTELLECT_GENERATED_AT = "2026-12-11T23:12:47.943Z";
