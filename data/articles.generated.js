@@ -1,5 +1,5 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-11T23:12:47.943Z */
+/* Обновлено: 2026-12-12T21:56:41.294Z */
 window.INTELLECT_GENERATED = [
   {
     "id": "openai-introducing-gpt-6-3-astra",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-11T23:12:47.943Z";
+window.INTELLECT_GENERATED_AT = "2026-12-12T21:56:41.294Z";
