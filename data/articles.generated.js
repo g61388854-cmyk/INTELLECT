@@ -1,20 +1,20 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-13T21:16:34.776Z */
+/* Обновлено: 2026-12-15T01:19:23.472Z */
 window.INTELLECT_GENERATED = [
   {
-    "id": "openai-introducing-gpt-6-3-astra",
+    "id": "openai-openai-and-norad-bring-more-holiday-magic-t",
     "category": "ai",
     "source": "OpenAI",
-    "title": "Introducing GPT‑6.3 Astra",
-    "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
     "author": "Лента OpenAI",
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "readMins": 3,
-    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "link": "https://openai.com/index/norad-tracks-santa-2026",
     "body": [
       {
         "t": "p",
-        "c": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+        "c": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
       },
       {
         "t": "p",
@@ -23,19 +23,82 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-how-mozilla-used-gpt-6-cyber-to-find-146-fi",
+    "id": "openai-meet-skydive",
     "category": "ai",
     "source": "OpenAI",
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "title": "Meet Skydive",
+    "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
     "author": "Лента OpenAI",
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "link": "https://openai.com/index/meet-skydive",
     "body": [
       {
         "t": "p",
-        "c": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+        "c": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-preserving-human-understanding-in-the-age-o",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-14",
+    "readMins": 3,
+    "link": "https://openai.com/index/preserving-human-understanding",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-is-insurance-the-answer",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Is insurance the answer?",
+    "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-14",
+    "readMins": 3,
+    "link": "https://openai.com/index/is-insurance-the-answer",
+    "body": [
+      {
+        "t": "p",
+        "c": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-programmatic-inference-compiling-requ",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-14",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -107,48 +170,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-investing-in-san-francisco",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Investing in San Francisco",
-    "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-10",
-    "readMins": 3,
-    "link": "https://openai.com/index/investing-in-san-francisco-housing",
-    "body": [
-      {
-        "t": "p",
-        "c": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-honoring-human-rights-defenders",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Honoring human rights defenders",
-    "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-10",
-    "readMins": 3,
-    "link": "https://openai.com/index/honoring-human-rights-defenders",
-    "body": [
-      {
-        "t": "p",
-        "c": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "google-deepmind-accurate-robust-transcription-for-",
     "category": "research",
     "source": "Google DeepMind",
@@ -200,27 +221,6 @@ window.INTELLECT_GENERATED = [
     "date": "2026-12-10",
     "readMins": 3,
     "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-training-the-next-olmo-with-google-cl",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-10",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
     "body": [
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-13T21:16:34.776Z";
+window.INTELLECT_GENERATED_AT = "2026-12-15T01:19:23.472Z";
