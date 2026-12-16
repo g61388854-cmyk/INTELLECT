@@ -1,20 +1,20 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-15T01:19:23.472Z */
+/* Обновлено: 2026-12-16T02:10:14.843Z */
 window.INTELLECT_GENERATED = [
   {
-    "id": "openai-openai-and-norad-bring-more-holiday-magic-t",
+    "id": "openai-the-judgement-bubble",
     "category": "ai",
     "source": "OpenAI",
-    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "title": "The judgement bubble",
+    "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
     "author": "Лента OpenAI",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "readMins": 3,
-    "link": "https://openai.com/index/norad-tracks-santa-2026",
+    "link": "https://openai.com/index/the-judgement-bubble",
     "body": [
       {
         "t": "p",
-        "c": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+        "c": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
       },
       {
         "t": "p",
@@ -23,19 +23,19 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-meet-skydive",
+    "id": "openai-dynamic-weird-machine-programming",
     "category": "ai",
     "source": "OpenAI",
-    "title": "Meet Skydive",
-    "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "title": "Dynamic Weird Machine Programming",
+    "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
     "author": "Лента OpenAI",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "readMins": 3,
-    "link": "https://openai.com/index/meet-skydive",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "body": [
       {
         "t": "p",
-        "c": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+        "c": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
       },
       {
         "t": "p",
@@ -44,19 +44,19 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-preserving-human-understanding-in-the-age-o",
+    "id": "openai-ai-use-is-accelerating-so-is-the-gap-betwee",
     "category": "ai",
     "source": "OpenAI",
-    "title": "Preserving human understanding in the age of superintelligence",
-    "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
     "author": "Лента OpenAI",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "readMins": 3,
-    "link": "https://openai.com/index/preserving-human-understanding",
+    "link": "https://openai.com/index/enterprise-ai-in-2027",
     "body": [
       {
         "t": "p",
-        "c": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+        "c": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
       },
       {
         "t": "p",
@@ -65,19 +65,19 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-is-insurance-the-answer",
+    "id": "openai-how-meesho-lets-ai-clear-low-risk-pull-requ",
     "category": "ai",
     "source": "OpenAI",
-    "title": "Is insurance the answer?",
-    "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
     "author": "Лента OpenAI",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "readMins": 3,
-    "link": "https://openai.com/index/is-insurance-the-answer",
+    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
     "body": [
       {
         "t": "p",
-        "c": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+        "c": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
       },
       {
         "t": "p",
@@ -86,15 +86,141 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-programmatic-inference-compiling-requ",
+    "id": "google-deepmind-lyria-4-evolving-music-generation-",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-15",
+    "readMins": 3,
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "google-deepmind-how-gemini-4-is-helping-scientists",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-15",
+    "readMins": 3,
+    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "google-deepmind-gemini-decision-2-a-frontier-decis",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-15",
+    "readMins": 3,
+    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-nvidia-kumo-labs-tabular-language-pre",
     "category": "ai",
     "source": "Hugging Face",
-    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
     "excerpt": "Подробности — в полном материале на сайте источника.",
     "author": "Лента Hugging Face",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "readMins": 3,
-    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-ash-drives-a-real-robot-arm-from-an-8",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-15",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-building-robust-and-domain-adapted-ta",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-15",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-introducing-diffusers-js-local-image-",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-15",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/diffusersjs",
     "body": [
       {
         "t": "p",
@@ -120,132 +246,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-swarms-solos-messageboards-and-artifa",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-11",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/training-swarms-part-2",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-petabyte-scale-streaming-copy-from-am",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-11",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/hf-s3ream",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "google-deepmind-accurate-robust-transcription-for-",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "Accurate, robust transcription for real-world audio",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-12-10",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "google-deepmind-alphafold-kinome-mapping-the-inter",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-12-10",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "body": [
-      {
-        "t": "p",
-        "c": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-the-open-data-behind-nemotron-models",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "The Open Data Behind Nemotron Models",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-10",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "google-deepmind-nano-banana-3-brings-precise-creat",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "Nano Banana 3 brings precise creative control to your images",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-12-08",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-15T01:19:23.472Z";
+window.INTELLECT_GENERATED_AT = "2026-12-16T02:10:14.843Z";
