@@ -1,20 +1,83 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-16T02:10:14.843Z */
+/* Обновлено: 2026-12-16T16:59:45.594Z */
 window.INTELLECT_GENERATED = [
   {
-    "id": "openai-the-judgement-bubble",
+    "id": "openai-how-deutsche-telekom-turns-conversation-int",
     "category": "ai",
     "source": "OpenAI",
-    "title": "The judgement bubble",
-    "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
     "author": "Лента OpenAI",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "readMins": 3,
-    "link": "https://openai.com/index/the-judgement-bubble",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "body": [
       {
         "t": "p",
-        "c": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+        "c": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "google-deepmind-advancing-frontier-cyber-defense-w",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-16",
+    "readMins": 3,
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-hugging-face-memo-series",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Hugging Face Memo Series",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-16",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-tokenizers-v1-0-0-faster-correct-ever",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-16",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/tokenizers-v1-release",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -44,6 +107,27 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
+    "id": "openai-the-judgement-bubble",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "The judgement bubble",
+    "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-15",
+    "readMins": 3,
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "body": [
+      {
+        "t": "p",
+        "c": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
     "id": "openai-ai-use-is-accelerating-so-is-the-gap-betwee",
     "category": "ai",
     "source": "OpenAI",
@@ -57,27 +141,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-how-meesho-lets-ai-clear-low-risk-pull-requ",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-15",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "body": [
-      {
-        "t": "p",
-        "c": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
       },
       {
         "t": "p",
@@ -191,69 +254,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-building-robust-and-domain-adapted-ta",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-15",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-introducing-diffusers-js-local-image-",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-15",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/diffusersjs",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "google-deepmind-easing-power-grid-congestion",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "Easing power grid congestion",
-    "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-12-11",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "body": [
-      {
-        "t": "p",
-        "c": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "nvidia-open-from-data-center-to-desktop-nvidia-exp",
     "category": "tech",
     "source": "NVIDIA",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-16T02:10:14.843Z";
+window.INTELLECT_GENERATED_AT = "2026-12-16T16:59:45.594Z";
