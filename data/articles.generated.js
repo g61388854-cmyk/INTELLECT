@@ -1,6 +1,27 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-16T16:59:45.594Z */
+/* Обновлено: 2026-12-17T12:48:00.389Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "openai-perfectted-is-making-ai-everyone-s-advantag",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-17",
+    "readMins": 3,
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "body": [
+      {
+        "t": "p",
+        "c": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "openai-how-deutsche-telekom-turns-conversation-int",
     "category": "ai",
@@ -15,6 +36,48 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-how-brex-is-testing-daybreak-to-speed-up-se",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-16",
+    "readMins": 3,
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "body": [
+      {
+        "t": "p",
+        "c": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "google-deepmind-pushing-the-frontier-of-natural-co",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-16",
+    "readMins": 3,
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -86,27 +149,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-dynamic-weird-machine-programming",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Dynamic Weird Machine Programming",
-    "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-15",
-    "readMins": 3,
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
-    "body": [
-      {
-        "t": "p",
-        "c": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "openai-the-judgement-bubble",
     "category": "ai",
     "source": "OpenAI",
@@ -120,27 +162,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-ai-use-is-accelerating-so-is-the-gap-betwee",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-15",
-    "readMins": 3,
-    "link": "https://openai.com/index/enterprise-ai-in-2027",
-    "body": [
-      {
-        "t": "p",
-        "c": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
       },
       {
         "t": "p",
@@ -179,27 +200,6 @@ window.INTELLECT_GENERATED = [
     "date": "2026-12-15",
     "readMins": 3,
     "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "google-deepmind-gemini-decision-2-a-frontier-decis",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "Gemini Decision 2: A frontier decision model",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-12-15",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
     "body": [
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-16T16:59:45.594Z";
+window.INTELLECT_GENERATED_AT = "2026-12-17T12:48:00.389Z";
