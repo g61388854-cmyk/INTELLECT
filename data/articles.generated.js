@@ -1,6 +1,48 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-17T12:48:00.389Z */
+/* Обновлено: 2026-12-18T12:26:29.732Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "hugging-face-arabic-asr-with-nvidia-nemotron-3-5-t",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-18",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-global-post-election-report",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Global post-election report",
+    "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-17",
+    "readMins": 3,
+    "link": "https://openai.com/index/global-post-election-report",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "openai-perfectted-is-making-ai-everyone-s-advantag",
     "category": "ai",
@@ -15,6 +57,69 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-adding-segmentation-and-text-free-poi",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-17",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-granite-switch-4-1-2-augmenting-front",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-17",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-mapping-the-ai-evaluation-ecosystem-e",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-17",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -107,69 +212,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-hugging-face-memo-series",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Hugging Face Memo Series",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-16",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-tokenizers-v1-0-0-faster-correct-ever",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-16",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/tokenizers-v1-release",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-the-judgement-bubble",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "The judgement bubble",
-    "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-15",
-    "readMins": 3,
-    "link": "https://openai.com/index/the-judgement-bubble",
-    "body": [
-      {
-        "t": "p",
-        "c": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "google-deepmind-lyria-4-evolving-music-generation-",
     "category": "research",
     "source": "Google DeepMind",
@@ -200,48 +242,6 @@ window.INTELLECT_GENERATED = [
     "date": "2026-12-15",
     "readMins": 3,
     "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-nvidia-kumo-labs-tabular-language-pre",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-15",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-ash-drives-a-real-robot-arm-from-an-8",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-15",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
     "body": [
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-17T12:48:00.389Z";
+window.INTELLECT_GENERATED_AT = "2026-12-18T12:26:29.732Z";
