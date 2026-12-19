@@ -1,6 +1,90 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-18T12:26:29.732Z */
+/* Обновлено: 2026-12-19T11:49:29.950Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "openai-staying-in-the-loop-measuring-human-oversig",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-18",
+    "readMins": 3,
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-how-we-built-intelligent-ui-in-chatgpt",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-18",
+    "readMins": 3,
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "body": [
+      {
+        "t": "p",
+        "c": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-introducing-gpt-live-1-2-with-full-duplex-v",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-18",
+    "readMins": 3,
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "body": [
+      {
+        "t": "p",
+        "c": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-how-a-small-wealth-firm-puts-chatgpt-codex-",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-18",
+    "readMins": 3,
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "body": [
+      {
+        "t": "p",
+        "c": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "hugging-face-arabic-asr-with-nvidia-nemotron-3-5-t",
     "category": "ai",
@@ -23,40 +107,19 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-global-post-election-report",
+    "id": "hugging-face-the-finest-qwen4-harness-adapters-a-s",
     "category": "ai",
-    "source": "OpenAI",
-    "title": "Global post-election report",
-    "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-17",
+    "source": "Hugging Face",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-18",
     "readMins": 3,
-    "link": "https://openai.com/index/global-post-election-report",
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
     "body": [
       {
         "t": "p",
-        "c": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-perfectted-is-making-ai-everyone-s-advantag",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-17",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/perfectted",
-    "body": [
-      {
-        "t": "p",
-        "c": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -99,69 +162,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-mapping-the-ai-evaluation-ecosystem-e",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-17",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-how-deutsche-telekom-turns-conversation-int",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-16",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "body": [
-      {
-        "t": "p",
-        "c": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-how-brex-is-testing-daybreak-to-speed-up-se",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-16",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "body": [
-      {
-        "t": "p",
-        "c": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
       },
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-18T12:26:29.732Z";
+window.INTELLECT_GENERATED_AT = "2026-12-19T11:49:29.950Z";
