@@ -1,5 +1,5 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-19T11:49:29.950Z */
+/* Обновлено: 2026-12-20T11:55:46.734Z */
 window.INTELLECT_GENERATED = [
   {
     "id": "openai-staying-in-the-loop-measuring-human-oversig",
@@ -78,90 +78,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-arabic-asr-with-nvidia-nemotron-3-5-t",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-18",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-the-finest-qwen4-harness-adapters-a-s",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-18",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-adding-segmentation-and-text-free-poi",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-17",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-granite-switch-4-1-2-augmenting-front",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-17",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -338,4 +254,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-19T11:49:29.950Z";
+window.INTELLECT_GENERATED_AT = "2026-12-20T11:55:46.734Z";
