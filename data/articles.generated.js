@@ -1,6 +1,69 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-20T11:55:46.734Z */
+/* Обновлено: 2026-12-21T14:52:19.939Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "openai-introducing-openai-voyager",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Introducing OpenAI Voyager",
+    "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible…",
+    "author": "Лента OpenAI",
+    "date": "2026-12-21",
+    "readMins": 3,
+    "link": "https://openai.com/index/voyager",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-gpt-ada-helps-physicists-make-progress-on-d",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-21",
+    "readMins": 3,
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "body": [
+      {
+        "t": "p",
+        "c": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-the-next-generation-of-game-development",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "The next generation of game development",
+    "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-21",
+    "readMins": 3,
+    "link": "https://openai.com/index/next-generation-game-development",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "openai-staying-in-the-loop-measuring-human-oversig",
     "category": "ai",
@@ -23,19 +86,19 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-how-we-built-intelligent-ui-in-chatgpt",
+    "id": "hugging-face-arabic-asr-with-nvidia-nemotron-3-5-t",
     "category": "ai",
-    "source": "OpenAI",
-    "title": "How we built Intelligent UI in ChatGPT",
-    "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-    "author": "Лента OpenAI",
+    "source": "Hugging Face",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
     "date": "2026-12-18",
     "readMins": 3,
-    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "body": [
       {
         "t": "p",
-        "c": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -44,19 +107,19 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-introducing-gpt-live-1-2-with-full-duplex-v",
+    "id": "hugging-face-the-finest-qwen4-harness-adapters-a-s",
     "category": "ai",
-    "source": "OpenAI",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-    "author": "Лента OpenAI",
+    "source": "Hugging Face",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
     "date": "2026-12-18",
     "readMins": 3,
-    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
     "body": [
       {
         "t": "p",
-        "c": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -65,19 +128,40 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-how-a-small-wealth-firm-puts-chatgpt-codex-",
+    "id": "hugging-face-adding-segmentation-and-text-free-poi",
     "category": "ai",
-    "source": "OpenAI",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-18",
+    "source": "Hugging Face",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-17",
     "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
     "body": [
       {
         "t": "p",
-        "c": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-granite-switch-4-1-2-augmenting-front",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-17",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
       },
       {
         "t": "p",
@@ -254,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-20T11:55:46.734Z";
+window.INTELLECT_GENERATED_AT = "2026-12-21T14:52:19.939Z";
