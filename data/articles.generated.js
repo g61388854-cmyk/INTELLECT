@@ -1,5 +1,5 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-21T14:52:19.939Z */
+/* Обновлено: 2026-12-22T13:49:45.142Z */
 window.INTELLECT_GENERATED = [
   {
     "id": "openai-introducing-openai-voyager",
@@ -65,19 +65,19 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-staying-in-the-loop-measuring-human-oversig",
+    "id": "openai-hebbia-gets-the-right-answer-in-40-fewer-st",
     "category": "ai",
     "source": "OpenAI",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
     "author": "Лента OpenAI",
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "readMins": 3,
-    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "body": [
       {
         "t": "p",
-        "c": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+        "c": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
       },
       {
         "t": "p",
@@ -86,15 +86,36 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-arabic-asr-with-nvidia-nemotron-3-5-t",
+    "id": "hugging-face-up-to-4-5x-faster-lfm3-on-laptops-and",
     "category": "ai",
     "source": "Hugging Face",
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "excerpt": "Подробности — в полном материале на сайте источника.",
     "author": "Лента Hugging Face",
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "readMins": 3,
-    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "hugging-face-from-prompt-to-action-agentic-control",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-21",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "body": [
       {
         "t": "p",
@@ -137,27 +158,6 @@ window.INTELLECT_GENERATED = [
     "date": "2026-12-17",
     "readMins": 3,
     "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "hugging-face-granite-switch-4-1-2-augmenting-front",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-17",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
     "body": [
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-21T14:52:19.939Z";
+window.INTELLECT_GENERATED_AT = "2026-12-22T13:49:45.142Z";
