@@ -1,6 +1,90 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-22T13:49:45.142Z */
+/* Обновлено: 2026-12-23T13:31:30.390Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "openai-the-new-chatgpt-for-financial-services-gets",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-22",
+    "readMins": 3,
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "body": [
+      {
+        "t": "p",
+        "c": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-an-update-on-openai-s-approach-to-safety-ca",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-22",
+    "readMins": 3,
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-opening-an-openai-office-in-canada",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Opening an OpenAI Office in Canada",
+    "excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-22",
+    "readMins": 3,
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "google-deepmind-bringing-real-time-security-oversi",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "Bringing real-time security oversight to AI agents",
+    "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-22",
+    "readMins": 3,
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "body": [
+      {
+        "t": "p",
+        "c": "An early assessment of Google DeepMind’s built-in security oversight agent."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "openai-introducing-openai-voyager",
     "category": "ai",
@@ -15,69 +99,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-gpt-ada-helps-physicists-make-progress-on-d",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-21",
-    "readMins": 3,
-    "link": "https://openai.com/index/gpt-ada-physics",
-    "body": [
-      {
-        "t": "p",
-        "c": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-the-next-generation-of-game-development",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "The next generation of game development",
-    "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-21",
-    "readMins": 3,
-    "link": "https://openai.com/index/next-generation-game-development",
-    "body": [
-      {
-        "t": "p",
-        "c": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-hebbia-gets-the-right-answer-in-40-fewer-st",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-21",
-    "readMins": 3,
-    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-    "body": [
-      {
-        "t": "p",
-        "c": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
       },
       {
         "t": "p",
@@ -233,27 +254,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "google-deepmind-how-gemini-4-is-helping-scientists",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-12-15",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "nvidia-open-from-data-center-to-desktop-nvidia-exp",
     "category": "tech",
     "source": "NVIDIA",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-22T13:49:45.142Z";
+window.INTELLECT_GENERATED_AT = "2026-12-23T13:31:30.390Z";
