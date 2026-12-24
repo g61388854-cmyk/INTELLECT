@@ -1,6 +1,48 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-23T13:31:30.390Z */
+/* Обновлено: 2026-12-24T13:39:03.320Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "openai-animating-worlds",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "Animating worlds",
+    "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-23",
+    "readMins": 3,
+    "link": "https://openai.com/index/animating-worlds",
+    "body": [
+      {
+        "t": "p",
+        "c": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
+  {
+    "id": "openai-a-sonnet-for-another-machine",
+    "category": "ai",
+    "source": "OpenAI",
+    "title": "A Sonnet for Another Machine",
+    "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "author": "Лента OpenAI",
+    "date": "2026-12-23",
+    "readMins": 3,
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "body": [
+      {
+        "t": "p",
+        "c": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "openai-the-new-chatgpt-for-financial-services-gets",
     "category": "ai",
@@ -44,27 +86,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "openai-opening-an-openai-office-in-canada",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Opening an OpenAI Office in Canada",
-    "excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-    "author": "Лента OpenAI",
-    "date": "2026-12-22",
-    "readMins": 3,
-    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "body": [
-      {
-        "t": "p",
-        "c": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "google-deepmind-bringing-real-time-security-oversi",
     "category": "research",
     "source": "Google DeepMind",
@@ -78,27 +99,6 @@ window.INTELLECT_GENERATED = [
       {
         "t": "p",
         "c": "An early assessment of Google DeepMind’s built-in security oversight agent."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
-    "id": "openai-introducing-openai-voyager",
-    "category": "ai",
-    "source": "OpenAI",
-    "title": "Introducing OpenAI Voyager",
-    "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible…",
-    "author": "Лента OpenAI",
-    "date": "2026-12-21",
-    "readMins": 3,
-    "link": "https://openai.com/index/voyager",
-    "body": [
-      {
-        "t": "p",
-        "c": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
       },
       {
         "t": "p",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-23T13:31:30.390Z";
+window.INTELLECT_GENERATED_AT = "2026-12-24T13:39:03.321Z";
