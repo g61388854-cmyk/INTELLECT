@@ -1,5 +1,5 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-26T12:48:18.958Z */
+/* Обновлено: 2026-12-27T12:59:02.645Z */
 window.INTELLECT_GENERATED = [
   {
     "id": "openai-animating-worlds",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-26T12:48:18.958Z";
+window.INTELLECT_GENERATED_AT = "2026-12-27T12:59:02.645Z";
