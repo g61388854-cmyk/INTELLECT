@@ -1,6 +1,27 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-27T12:59:02.645Z */
+/* Обновлено: 2026-12-28T16:12:28.672Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "google-deepmind-dedicated-cryptanalysis-safeguards",
+    "category": "research",
+    "source": "Google DeepMind",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Google DeepMind",
+    "date": "2026-12-27",
+    "readMins": 3,
+    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "openai-animating-worlds",
     "category": "ai",
@@ -233,27 +254,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "google-deepmind-lyria-4-evolving-music-generation-",
-    "category": "research",
-    "source": "Google DeepMind",
-    "title": "Lyria 4: Evolving music generation into co-production",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Google DeepMind",
-    "date": "2026-12-15",
-    "readMins": 3,
-    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "nvidia-open-from-data-center-to-desktop-nvidia-exp",
     "category": "tech",
     "source": "NVIDIA",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-27T12:59:02.645Z";
+window.INTELLECT_GENERATED_AT = "2026-12-28T16:12:28.672Z";
