@@ -1,5 +1,5 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-29T14:51:54.458Z */
+/* Обновлено: 2026-12-30T13:59:30.404Z */
 window.INTELLECT_GENERATED = [
   {
     "id": "google-deepmind-dedicated-cryptanalysis-safeguards",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-29T14:51:54.458Z";
+window.INTELLECT_GENERATED_AT = "2026-12-30T13:59:30.404Z";
