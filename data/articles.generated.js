@@ -1,6 +1,27 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2026-12-31T14:15:15.561Z */
+/* Обновлено: 2027-01-01T14:48:59.681Z */
 window.INTELLECT_GENERATED = [
+  {
+    "id": "hugging-face-agentic-resource-discovery-1-0-and-ba",
+    "category": "ai",
+    "source": "Hugging Face",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "excerpt": "Подробности — в полном материале на сайте источника.",
+    "author": "Лента Hugging Face",
+    "date": "2026-12-30",
+    "readMins": 3,
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "body": [
+      {
+        "t": "p",
+        "c": "Подробности — в полном материале на сайте источника."
+      },
+      {
+        "t": "p",
+        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
+      }
+    ]
+  },
   {
     "id": "google-deepmind-dedicated-cryptanalysis-safeguards",
     "category": "research",
@@ -191,27 +212,6 @@ window.INTELLECT_GENERATED = [
     ]
   },
   {
-    "id": "hugging-face-adding-segmentation-and-text-free-poi",
-    "category": "ai",
-    "source": "Hugging Face",
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "excerpt": "Подробности — в полном материале на сайте источника.",
-    "author": "Лента Hugging Face",
-    "date": "2026-12-17",
-    "readMins": 3,
-    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "body": [
-      {
-        "t": "p",
-        "c": "Подробности — в полном материале на сайте источника."
-      },
-      {
-        "t": "p",
-        "c": "Это автоматически собранный анонс. Полный материал доступен в первоисточнике."
-      }
-    ]
-  },
-  {
     "id": "google-deepmind-pushing-the-frontier-of-natural-co",
     "category": "research",
     "source": "Google DeepMind",
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2026-12-31T14:15:15.561Z";
+window.INTELLECT_GENERATED_AT = "2027-01-01T14:48:59.681Z";
