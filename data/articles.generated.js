@@ -1,5 +1,5 @@
 /* Автоматически сгенерировано scripts/fetch-news.mjs — не редактировать вручную. */
-/* Обновлено: 2027-01-01T14:48:59.681Z */
+/* Обновлено: 2027-01-02T13:27:08.978Z */
 window.INTELLECT_GENERATED = [
   {
     "id": "hugging-face-agentic-resource-discovery-1-0-and-ba",
@@ -8,7 +8,7 @@ window.INTELLECT_GENERATED = [
     "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
     "excerpt": "Подробности — в полном материале на сайте источника.",
     "author": "Лента Hugging Face",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "readMins": 3,
     "link": "https://huggingface.co/blog/agentic-resource-discovery",
     "body": [
@@ -338,4 +338,4 @@ window.INTELLECT_GENERATED = [
     ]
   }
 ];
-window.INTELLECT_GENERATED_AT = "2027-01-01T14:48:59.681Z";
+window.INTELLECT_GENERATED_AT = "2027-01-02T13:27:08.979Z";
